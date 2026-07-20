@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686904837641",
+    "project_id": "vetvisionappdev",
+    "storage_bucket": "vetvisionappdev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686904837641:android:d23904acbb73bf11b7dad8",
+        "android_client_info": {
+          "package_name": "com.example.vet_vision"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEbCBTkofyorgstNvX0Y_3HGmZTid2ao8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
